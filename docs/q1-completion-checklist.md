@@ -42,8 +42,8 @@
 
 | Role | Reviewer | Date | Outcome / PR URL |
 |---|---|---|---|
-| Framework and scope | Jeeva Raman | — | Completed |
-| Lifecycle | Jeeva Raman | — | Completed |
+| Framework and scope | Jeeva Raman | 12/12/2026 | Completed |
+| Lifecycle | Jeeva Raman | 12/12/2026 | Completed |
 | Governance | Rahul Babu | — | Pending |
 | Architecture | Rahul Babu | — | Pending |
 | Final Q1 approval | Sathish Kishore | — | Pending |
