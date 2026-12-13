@@ -42,10 +42,10 @@
 
 | Role | Reviewer | Date | Outcome / PR URL |
 |---|---|---|---|
-| Framework and scope | To be assigned/confirmed | — | Pending |
-| Lifecycle | To be assigned/confirmed | — | Pending |
-| Governance | To be assigned/confirmed | — | Pending |
-| Architecture | To be assigned/confirmed | — | Pending |
-| Final Q1 approval | Recognized project leaders | — | Pending |
+| Framework and scope | Jeeva Raman | 12/12/2026 | Completed |
+| Lifecycle | Jeeva Raman | 12/12/2026 | Completed |
+| Governance | Rahul Babu | 13/12/2026 | Completed |
+| Architecture | Rahul Babu | 13/12/2026 | Completed |
+| Final Q1 approval | Sathish Kishore | 13/12/2026 | Completed |
 
 **Q1 is complete only after substantive drafts are reviewed, required changes addressed, and the leaders' agreed publication steps carried out.**

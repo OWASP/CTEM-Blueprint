@@ -429,7 +429,7 @@ If the retest fails, the finding remains outstanding. If testing cannot be perfo
 - Sections 11 and 12: architecture and project governance.
 - Sections 15–19: acceptance, completion, and later-quarter handover.
 
-### Planned repository references
+### Planned repository references documents.
 
 - `docs/introduction.md`
 - `docs/ctem-framework.md`
