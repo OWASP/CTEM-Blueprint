@@ -30,7 +30,7 @@ The CTEM Top 10 will be a **draft proposal** for discussion and evidence gatheri
 
 ## Q3 safeguards
 
-Reference tooling is intended for defensive validation in controlled environments. The project does not promise a production-grade Kasada equivalent or make any proprietary technology a dependency.
+Reference tooling is intended for defensive validation in controlled environments. The project does not promise a production-grade equivalent of any commercial bot-mitigation product or make any proprietary technology a dependency.
 
 ## Community and release practice
 
