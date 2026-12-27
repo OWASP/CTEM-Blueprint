@@ -1,17 +1,9 @@
 # Security Policy
 
-## Reporting a vulnerability
+Do **not** report secrets, customer information, private exploit details, or nonpublic security findings through public issues.
 
-Please report suspected security vulnerabilities privately and responsibly.
+For a suspected security issue concerning the **CTEM Blueprint repository or its project-managed systems**, use the official [OWASP Contact and Support channel](https://owasp.org/contact) and request confidential routing to the CTEM Blueprint project leadership. If GitHub private vulnerability reporting has been enabled for this repository, it may also be used, but availability has not been independently verified.
 
-Use the repository's security reporting mechanisms or contact the maintainers directly.
+For vulnerabilities in third-party products, use the affected product owner's disclosure channel rather than this project's issue tracker.
 
-## Disclosure process
-
-- Validate the report and assess impact.
-- Coordinate a fix and responsible disclosure timeline.
-- Publish a security advisory when appropriate.
-
-## Supported versions
-
-This repository is currently treated as a draft blueprint and should be evaluated for current operational use before production deployment.
+The project presently publishes draft methodology documentation, not a supported production security product. The project leadership should coordinate private triage and responsible disclosure without publicly exposing report details.

@@ -3,11 +3,28 @@
   "title": "Dashboard Metrics Schema",
   "type": "object",
   "properties": {
-    "metricName": { "type": "string" },
-    "metricType": { "type": "string" },
-    "description": { "type": "string" },
-    "value": { "type": "number" },
-    "target": { "type": "number" }
+    "metricName": {
+      "type": "string"
+    },
+    "metricType": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "value": {
+      "type": "number"
+    },
+    "target": {
+      "type": "number"
+    }
   },
-  "required": ["metricName", "metricType", "description", "value", "target"]
+  "required": [
+    "metricName",
+    "metricType",
+    "description",
+    "value",
+    "target"
+  ],
+  "$comment": "Deferred planning scaffold; not an adopted schema or a Q1 requirement. Properties and semantics require later-quarter review."
 }

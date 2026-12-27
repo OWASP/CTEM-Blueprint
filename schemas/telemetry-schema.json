@@ -3,11 +3,29 @@
   "title": "Telemetry Schema",
   "type": "object",
   "properties": {
-    "timestamp": { "type": "string", "format": "date-time" },
-    "source": { "type": "string" },
-    "eventType": { "type": "string" },
-    "severity": { "type": "string" },
-    "details": { "type": "object" }
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": "string"
+    },
+    "eventType": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string"
+    },
+    "details": {
+      "type": "object"
+    }
   },
-  "required": ["timestamp", "source", "eventType", "severity", "details"]
+  "required": [
+    "timestamp",
+    "source",
+    "eventType",
+    "severity",
+    "details"
+  ],
+  "$comment": "Deferred planning scaffold; not an adopted schema or a Q1 requirement. Properties and semantics require later-quarter review."
 }

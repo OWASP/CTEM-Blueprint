@@ -3,12 +3,32 @@
   "title": "Exposure Scoring Schema",
   "type": "object",
   "properties": {
-    "asset": { "type": "string" },
-    "exposureId": { "type": "string" },
-    "severity": { "type": "string" },
-    "likelihood": { "type": "number" },
-    "impact": { "type": "number" },
-    "score": { "type": "number" }
+    "asset": {
+      "type": "string"
+    },
+    "exposureId": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string"
+    },
+    "likelihood": {
+      "type": "number"
+    },
+    "impact": {
+      "type": "number"
+    },
+    "score": {
+      "type": "number"
+    }
   },
-  "required": ["asset", "exposureId", "severity", "likelihood", "impact", "score"]
+  "required": [
+    "asset",
+    "exposureId",
+    "severity",
+    "likelihood",
+    "impact",
+    "score"
+  ],
+  "$comment": "Deferred planning scaffold; not an adopted schema or a Q1 requirement. Does not implement the proposed Q2 likelihood × impact × exploitability model; scoring semantics remain pending."
 }

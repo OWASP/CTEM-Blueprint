@@ -55,4 +55,4 @@ Define test-only users/data, rate limits, boundaries, scope approval, stop condi
 
 ## Q1 outcome
 
-This architecture is a **proposal for Q3–Q4 design work**. Q1 only establishes the integration points, decision roles and evidence boundaries. Refer to the [roadmap](../ROADMAP.md).
+This architecture is a **foundation for proposed Q2 initial examples and Q3 expanded integration work**. Q1 only establishes the integration points, decision roles and evidence boundaries. Refer to the [roadmap](../ROADMAP.md).

@@ -1,39 +1,20 @@
 # OWASP CTEM Blueprint — First-year Roadmap
 
-**Status:** Working project plan based on the **10 October 2026 Q1 planning meeting**. Proposed deliverables remain subject to leader review and community feedback.
+**Status:** Recovered planning baseline, not an approved delivery commitment. Adapted from the original project submission and 10 October 2026 Q1 planning guidelines. Quarters are milestones, not fixed calendar dates. All promotion and publication decisions remain subject to review.
 
-The project covers **web, API, mobile and AI/LLM security**. Quarter numbers refer to project milestones rather than fixed calendar quarters.
-
-| Quarter | Theme | Planned outcome |
+| Quarter | Theme | Proposed deliverables |
 |---|---|---|
-| **Q1** | Framework foundation | README, open licenses, contribution/governance docs, scope, lifecycle, glossary, responsible AI and architecture diagrams |
-| **Q2** | Taxonomy and mappings | Draft CTEM Top 10, mappings to existing OWASP web/API/mobile/GenAI and automated-threat resources, reviewed scenarios |
-| **Q3** | Safe reference tooling | Proof-of-concept validation playbooks, CI/CD examples, edge/telemetry reference architecture; limited to approved test systems |
-| **Q4** | Integration and community validation | Example dashboards and evidence workflows, industry scenarios, documentation refinement, review of candidate release |
+| Q1 | Foundation | OWASP onboarding and recognized leadership/contact verification; repo/project page; introduction, scope, framework, lifecycle, governance, contributions, responsible AI, glossary; reference and CI/CD architecture including edge control context. |
+| Q2 | Taxonomy and validation | Draft CTEM Top 10; versioned OWASP Web/API/Mobile/LLM/Automated Threats mappings; provisional likelihood × impact × exploitability scoring proposal; initial CI/CD examples and Web/API playbooks; AI prompt injection, disclosure, tool invocation, excessive agency and access control scenarios. |
+| Q3 | Expansion and reference integration | Mobile API misuse, ATO, credential stuffing, scraping, carding, scalping, business logic and AI misuse scenarios; vendor-neutral edge and automation-aware architecture; human-reviewed AI guidance; policy/telemetry schemas, dashboard metrics and expanded CI/CD examples. |
+| Q4 | Community validation and release candidate | Retail, banking, FinTech, SaaS and AI-enabled use cases; domain examples; community review; candidate v1.0 release notes and project page updates; maturity review and annual maintenance cadence. |
 
-## Q1 acceptance criteria
+## Acceptance and safety
 
-- [x] Required Q1 file paths created in the repository (content quality and review separately assessed).
-- [ ] Each required document contains a reviewable substantive draft.
-- [ ] Governance and licensing reviewed by recognized project leaders.
-- [ ] Scope explicitly addresses Web, API, Mobile, and AI/LLM systems.
-- [ ] Lifecycle and architecture documents use consistent concepts and phase order.
-- [ ] Leaders complete documented Q1 review and record approvals.
-- [ ] Accepted material merged to the official integration/default branch.
-- [ ] OWASP project page and leader contacts checked against the live project record.
+- Q1 is documentation-only; the [Q1 guidelines](docs/quarter-1-project-guidelines.md) and [acceptance checklist](docs/q1-completion-checklist.md) define the baseline.
+- Q2 Top 10 is a proposal, not an official OWASP ranking. Mappings must identify source editions and scoring must be reviewed before implementation.
+- Q2–Q3 examples are limited to authorized, controlled environments; no vendor dependencies or production enforcement are required.
+- Q4 v1.0 is a target, not an existing release. Record actual review and approval before publishing.
+- Confirm recognized leaders, project-page information, document ownership, licensing and DCO before acceptance. Track decisions in GitHub; no dates or approvals are inferred.
 
-See [Q1 checklist](docs/q1-completion-checklist.md). Do not mark items as complete until evidence exists.
-
-## Q2 boundaries
-
-The CTEM Top 10 will be a **draft proposal** for discussion and evidence gathering, **not an official OWASP Top 10** merely because it appears in this repository. Risk categories and mappings need community review and source references.
-
-## Q3 safeguards
-
-Reference tooling is intended for defensive validation in controlled environments. The project does not promise a production-grade commercial security platform or make any proprietary technology a dependency.
-
-## Community and release practice
-
-Aim for at least one meaningful public release per year, with a changelog and project-page activity updates. Avoid promising a stable release before security review, maintainership and usable artifacts are established.
-
-**Owners and dates:** Track actual decisions and dates in GitHub issues/projects; see [planning notes](meetings/2026-10-10-q1-planning.md) for initial Q1 assignments.
+See [planning notes](meetings/2026-10-10-q1-planning.md) and [closure evidence](docs/q1-remediation-evidence.md).

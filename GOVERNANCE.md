@@ -49,7 +49,7 @@ This guide makes that baseline more specific; it does not identify or appoint pr
 
 The Q1 guideline supplied separately for this project defines a documentation foundation: project introduction, scope, framework and lifecycle, governance and contribution guidance, responsible-AI principles, glossary, roadmap, and conceptual reference and CI/CD architectures.
 
-The guideline is not present in the reviewed branch. Before accepting Q1 completion, maintainers should add or link the agreed version and record its status.
+The guideline was absent at the November review snapshot. A [recovered Markdown adaptation](docs/quarter-1-project-guidelines.md) is now available for review; maintainers must confirm its authority before accepting Q1.
 
 The existence of directories for later work does not expand Q1 acceptance criteria. Final Top 10 content, comprehensive mappings, detailed validation playbooks, numerical scoring models, schemas, dashboards, automation templates, tooling, and a complete v1.0 framework remain outside this foundation milestone unless an explicit scope decision changes that boundary.
 
@@ -83,7 +83,7 @@ Accepted foundation guidance may still carry a project-wide draft version. Conte
 
 Maintain one authoritative location for each topic. Supporting files should link to it rather than maintain competing copies.
 
-In particular, the root file `CTEM Lifecycle` and `docs/ctem-5-phase-lifecycle.md` contain different phase sequences at the reviewed commit. Maintainers must decide the intended sequence and consolidate the material into an agreed canonical path. This governance draft does not choose the technical sequence on the team's behalf.
+At the November review commit, two lifecycle documents contained different sequences. The duplicate root file was removed in `d3052f8`; [the canonical lifecycle](docs/ctem-5-phase-lifecycle.md) remains the proposed Blueprint adaptation. Leader acceptance of the sequence remains pending.
 
 ## 3. Roles and Accountability
 
@@ -276,7 +276,7 @@ Handle complaints on a need-to-know basis and follow Foundation policy. Do not p
 
 Security defects, exposed secrets, and confidential vulnerability reports must not be submitted through ordinary public issues or pull requests.
 
-At the time of review, `SECURITY.md` asks for private reporting but provides no concrete maintainer contact, and GitHub private vulnerability reporting is disabled. Do not tell contributors that a working private-report form exists until it has been enabled and verified.
+At the November review, `SECURITY.md` lacked a concrete route and GitHub private vulnerability reporting was reported disabled. The reconciled [SECURITY.md](SECURITY.md) provides contact guidance; availability of a dedicated confidential route still requires verification. Do not tell contributors that a working private-report form exists until it has been enabled and verified.
 
 Before adopting this guide, maintainers should:
 
@@ -292,7 +292,7 @@ Until a private route is published, ask through a non-sensitive contact request 
 
 ### 11.1 Current license and policy question
 
-The reviewed repository contains the **Apache License 2.0 (`Apache-2.0`)**. This guide does not replace that license, relicense existing material, or represent a different documentation license as already adopted.
+The November snapshot contained **Apache License 2.0 (`Apache-2.0`)**. The current tree also contains a [CC BY-SA 4.0 documentation notice](LICENSE-DOCS.md). Neither file is changed by this remediation; prior contributions and formal adoption remain subject to rights and policy confirmation. This guide does not replace that license, relicense existing material, or represent a different documentation license as already adopted.
 
 The published [OWASP Project Policy](https://policy.owasp.org/operational/projects) specifies documentation licensing requirements and reserves approval of departures to the Project Committee. Because this project is documentation-focused and currently uses Apache-2.0, leadership should confirm the applicable interpretation and any approved exception with OWASP, then record the outcome.
 
@@ -302,7 +302,7 @@ Do not assume either compliance or noncompliance solely from this draft. Any lic
 
 Contributors must have the right to submit their work, preserve relevant attribution, and identify externally sourced material and license restrictions.
 
-The published Project Policy requires a Developer Certificate of Origin (DCO) process unless a qualifying existing contribution agreement provides an applicable exemption. No repository-specific DCO or CLA procedure was found in the reviewed branch. Maintainers should document the applicable process in `CONTRIBUTING.md` and establish how attestations are checked. Do not claim that sign-off enforcement is already configured.
+The published Project Policy requires a Developer Certificate of Origin (DCO) process unless a qualifying existing contribution agreement provides an applicable exemption. No repository-specific DCO or CLA procedure was found at the November snapshot. [CONTRIBUTING.md](CONTRIBUTING.md) now documents DCO sign-off, but the eight Q1-only commits inspected on 27 December 2026 lack sign-off trailers; contributors and maintainers must resolve this through the applicable OWASP process. Do not claim that sign-off enforcement is already configured.
 
 Do not copy third-party standards or copyrighted material beyond what their terms permit. Prefer clear summaries and source references where redistribution rights are uncertain.
 
@@ -335,7 +335,7 @@ Where a proposed rule cannot be implemented with the current team or repository 
 
 ## Appendix A — Review Observations
 
-These observations describe the inspected snapshot and public repository settings on the review date. They are not additional claims of approved policy.
+These historical observations describe the November 2026 inspected snapshot and settings on that review date, not the current tree. See [current remediation evidence](docs/q1-remediation-evidence.md). They are not additional claims of approved policy.
 
 - The existing `GOVERNANCE.md` is a short outline describing maintainer approval, reviewer responsibilities, and consensus.
 - Root `CTEM Lifecycle` is a detailed proposal explicitly marked as not approved project policy; `docs/ctem-5-phase-lifecycle.md` is a separate scaffold with a different phase order.

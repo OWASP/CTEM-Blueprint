@@ -37,8 +37,8 @@
 ## Status labels
 
 - **Confirmed:** Evidence supports the stated hypothesis *within an explicitly documented scope*.
-- **Partially supported:** Some evidence exists but key steps or assumptions remain uncertain.
-- **Unconfirmed:** Available evidence does not substantiate the hypothesis; this does not prove safety.
+- **Not reproduced:** The hypothesis was not reproduced under the tested conditions; this does not establish safety.
+- **Inconclusive:** Evidence or coverage is insufficient to determine the outcome; partial support belongs in the confidence record.
 - **Not tested:** No approved validation performed.
 - **Mitigated / remediated / accepted:** Treatment disposition; each requires owner, rationale, and reassessment date or trigger.
 

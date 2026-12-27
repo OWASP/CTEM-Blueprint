@@ -1,7 +1,8 @@
+# Deferred illustrative no-op; not an active security gate.
 stages:
   - validate
 
 ctem_validation:
   stage: validate
   script:
-    - echo "Run CTEM validation checks here"
+    - echo "No CTEM validation implemented"

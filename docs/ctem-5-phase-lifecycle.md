@@ -74,11 +74,13 @@ These definitions provide a working baseline and should remain consistent with t
 
 ## 4. Lifecycle Overview
 
-The Q1 guideline defines the following order:
+The [recovered Q1 guideline](quarter-1-project-guidelines.md) proposes the following Blueprint-specific order:
 
 **Scope → Discover → Validate → Prioritize → Mobilize**
 
 The phases describe connected activities rather than a rigid, one-way sequence. Different findings can occupy different phases at the same time, and new evidence can require a return to an earlier phase.
+
+The conventional CTEM sequence is **Scoping → Discovery → Prioritization → Validation → Mobilization** (see [Gartner research reprint](https://www.ionix.io/wp-content/uploads/2025/03/Gartner-VM-To-CTEM.pdf) and [CTEM stages overview](https://ctem.org/docs/stages/)). The Blueprint adaptation below separates preliminary triage from formal treatment prioritization. It is not a claim that the conventional sequence has changed. Leader acceptance of this adaptation remains pending.
 
 ### 4.1 Why validation precedes formal prioritization here
 

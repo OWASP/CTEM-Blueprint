@@ -3,11 +3,34 @@
   "title": "Policy Schema",
   "type": "object",
   "properties": {
-    "policyName": { "type": "string" },
-    "owner": { "type": "string" },
-    "status": { "type": "string" },
-    "appliesTo": { "type": "array", "items": { "type": "string" } },
-    "controls": { "type": "array", "items": { "type": "string" } }
+    "policyName": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "appliesTo": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
   },
-  "required": ["policyName", "owner", "status", "appliesTo", "controls"]
+  "required": [
+    "policyName",
+    "owner",
+    "status",
+    "appliesTo",
+    "controls"
+  ],
+  "$comment": "Deferred planning scaffold; not an adopted schema or a Q1 requirement. Properties and semantics require later-quarter review."
 }

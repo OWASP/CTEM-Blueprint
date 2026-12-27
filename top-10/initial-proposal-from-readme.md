@@ -1,5 +1,7 @@
 # Historical CTEM Top 10 Proposal (Q2 Draft)
 
+> **Planning draft — deferred:** Unreviewed later-quarter material; not a Q1 deliverable, approved guidance, or a deployed control.
+
 > **Preserved from the previous repository root README during the Q1 foundation reorganization.** This is an **unreviewed, historical proposal**, **not an official OWASP Top 10**, a ranked risk list supported by prevalence data, or a completed Q1 deliverable. Detailed taxonomy work belongs to Quarter 2.
 
 

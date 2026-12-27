@@ -43,7 +43,7 @@ A reusable exposure record should contain:
 | Hypothesis | How the condition could cause a specific adverse outcome |
 | Validation method | Approved procedure, bounds and expected behavior |
 | Evidence | Redacted observations, control signals and links to controlled evidence |
-| Validation status | Confirmed / partially supported / unconfirmed / not tested |
+| Validation status | Confirmed / not reproduced / inconclusive / not tested (see lifecycle); record evidence confidence separately |
 | Impact and context | Potential business and user consequences |
 | Confidence and unknowns | Limitations, alternate explanations and missing evidence |
 | Treatment and approver | Decision, accountable owner, timeframe and rationale |

@@ -37,7 +37,7 @@ The Blueprint provides **methodology, evidence expectations, conceptual architec
 - Vendor-specific purchasing guidance, endorsements or proprietary implementations.
 - Unapproved testing or publication of private security data.
 
-These may be considered as scoped, safe future contributions only where appropriate.
+Eligible deferred design and tooling may be considered in later quarters with explicit safeguards. Unauthorized testing and disclosure of private security data are never in scope.
 
 ## Authorization requirements
 

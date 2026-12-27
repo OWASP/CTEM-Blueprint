@@ -1,5 +1,7 @@
 # Mobile API Misuse Playbook
 
+> **Planning draft — deferred:** Unreviewed later-quarter material; not a Q1 deliverable, approved guidance, or a deployed control.
+
 ## Goal
 
 Review and contain abuse of mobile APIs and client-to-server trust assumptions.

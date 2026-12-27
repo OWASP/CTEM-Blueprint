@@ -1,5 +1,7 @@
 # KPI and KRI Examples
 
+> **Planning draft — deferred:** Unreviewed later-quarter material; not a Q1 deliverable, approved guidance, or a deployed control.
+
 ## KPIs
 
 - Exposure backlog size
