@@ -24,7 +24,7 @@ An alert can indicate a possible weakness without showing that it can cause harm
 4. **Prioritize:** decide treatment order based on impact, evidence, urgency and uncertainty.
 5. **Mobilize:** assign remediation, mitigation or acceptance; then retest and feed back.
 
-This is the Blueprint’s proposed Q1 order. Emergency containment can occur at any phase; tests do not have to prove exploitability before urgent defensive action.
+This is the Blueprint’s proposed Q1 adaptation, not the conventional CTEM phase order; see the [lifecycle references](docs/ctem-5-phase-lifecycle.md#4-lifecycle-overview). Emergency containment can occur at any phase; tests do not have to prove exploitability before urgent defensive action.
 
 ## Quarter 1 documentation index
 
@@ -43,7 +43,7 @@ This is the Blueprint’s proposed Q1 order. Emergency containment can occur at 
 | Contribution process | [Contributing](CONTRIBUTING.md) |
 | Conduct and reporting | [Code of Conduct](CODE_OF_CONDUCT.md) |
 
-[Q1 acceptance and review checklist](docs/q1-completion-checklist.md) · [Q1 planning meeting notes](meetings/2026-10-10-q1-planning.md)
+[Recovered Q1 project guidelines](docs/quarter-1-project-guidelines.md) · [Remediation evidence](docs/q1-remediation-evidence.md) · [Q1 acceptance and review checklist](docs/q1-completion-checklist.md) · [Q1 planning meeting notes](meetings/2026-10-10-q1-planning.md)
 
 ## Relationship to other OWASP projects
 
@@ -57,8 +57,8 @@ Tests require written authorization, defined scope, synthetic accounts/data wher
 
 ## Contributing and licensing
 
-Contributions are welcome from everyone; OWASP project leadership has separate membership obligations. See [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), [SECURITY.md](SECURITY.md), and the [OWASP Code of Conduct](https://owasp.org/www-policy/operational/code-of-conduct/).
+Contributions are welcome from everyone; OWASP project leadership has separate membership obligations. See [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), [SECURITY.md](SECURITY.md), and the [OWASP Code of Conduct](https://policy.owasp.org/operational/code-of-conduct).
 
-Source code: [Apache License 2.0](LICENSE). Original documentation: [CC BY-SA 4.0](LICENSE-DOCS.md), subject to separately identified third-party licenses.
+Source code: [Apache License 2.0](LICENSE). Original documentation: [CC BY-SA 4.0](LICENSE-DOCS.md), subject to separately identified third-party licenses. The existing license notices are unchanged; leadership must confirm documentation licensing and rights for earlier contributions before closure.
 
 **Project milestones and approval status must be verified on the official project page and through the repository review process.**

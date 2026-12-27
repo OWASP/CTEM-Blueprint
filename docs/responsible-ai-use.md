@@ -21,7 +21,7 @@ These uses should not be conflated. A system that summarizes security logs is no
 
 **Human accountability:** A designated reviewer approves scope, testing, exposure status, mitigation and CI/CD release decisions. The model must not make binding decisions alone.
 
-**Authorization:** Do not let AI agents run scans, access systems, call production tools, create tickets with live changes, or invoke security controls without separately approved safeguards and explicit authorization.
+**Authorization:** AI assistants must not independently execute attacks or validation tests, invoke production security controls, make binding enforcement decisions or perform automatic remediation. Human operators must authorize and conduct scoped assessments; any future assisted tool integration requires separate review, explicit authorization and safeguards.
 
 **Data minimization:** Never paste secrets, access tokens, customer records, confidential architecture or sensitive logs into unapproved AI services. Use synthetic/redacted evidence and access-controlled services.
 

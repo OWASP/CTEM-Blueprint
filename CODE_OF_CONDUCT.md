@@ -1,6 +1,6 @@
 # Code of Conduct
 
-The OWASP CTEM Blueprint community follows the [OWASP Foundation Code of Conduct](https://owasp.org/www-policy/operational/code-of-conduct/) and other applicable OWASP policies.
+The OWASP CTEM Blueprint community follows the [OWASP Foundation Code of Conduct](https://policy.owasp.org/operational/code-of-conduct) and other applicable OWASP policies.
 
 All participants—including leaders, maintainers, contributors and reviewers—are expected to communicate respectfully, welcome good-faith criticism, avoid harassment and discrimination, and protect the confidentiality of reports or personal information.
 

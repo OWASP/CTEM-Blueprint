@@ -1,0 +1,11 @@
+# Deferred, illustrative no-op. Not an active workflow or security gate.
+name: CTEM validation example
+"on":
+  workflow_dispatch:
+permissions: {}
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder validation step
+        run: echo "No CTEM validation implemented"

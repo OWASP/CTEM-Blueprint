@@ -13,13 +13,14 @@ flowchart TD
   A["Business service and asset context"] --> B["Scope and authorization"]
   W["Web, API, Mobile, AI/LLM systems"] --> B
   B --> C["Candidate exposure discovery"]
-  C --> D["Hypotheses and test planning"]
+  C --> D["Preliminary triage, hypotheses and test planning"]
   D --> E["Authorized validation"]
   E --> F["Evidence and control outcomes"]
   F --> G["Prioritization and accountable decision"]
   G --> H["Remediate, mitigate, accept or escalate"]
   H --> I["Retest and continuous monitoring"]
   I --> C
+  I --> B
   J["Signals: app, identity, edge, CI/CD, telemetry"] --> C
   J --> E
   E --> K["Stop / escalate on unsafe condition"]

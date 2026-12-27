@@ -1,0 +1,12 @@
+// Deferred illustrative no-op; not an active security gate.
+pipeline {
+  agent any
+
+  stages {
+    stage('CTEM Validation') {
+      steps {
+        echo 'No CTEM validation implemented'
+      }
+    }
+  }
+}
